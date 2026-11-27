@@ -11,6 +11,7 @@
     ],
   },
   "files": [
+    { "path": "PrenomView.swift", "target-membership": [ "GitSandboxAventure/compile-sources" ] },
     { "kind": "folder", "path": "GitSandboxAventure", "target-membership": [ "GitSandboxAventure" ] },
     {
       "kind": "group",
